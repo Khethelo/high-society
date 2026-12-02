@@ -18,6 +18,12 @@
     if (event.key === 'Escape') closeMenu();
   });
 
+  const membershipForm = document.querySelector('#membership-form');
+  membershipForm?.addEventListener('submit', (event) => {
+    event.preventDefault();
+    document.querySelector('#membership-status').textContent = 'Demo only — your application has not been sent or saved.';
+  });
+
   const year = document.querySelector('#year');
   year.textContent = new Date().getFullYear();
 
